@@ -1,0 +1,13 @@
+# Binaries
+cns
+*.exe
+dist/
+build/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+.env
